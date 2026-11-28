@@ -32,7 +32,7 @@ We sat in the main chamber before the hearth with the fire burning low. Darys ha
 
 As I watched Darys breathe, I heard a low sound that started as wind, but shaped itself into something mournful. Slowly I turned back toward the hearth, and there I saw her, or what remained of her.
 
-I watched as the smoke shaped itself into a woman’s form, stately, older than myself and fuller of figure. I said nothing. There was no need. Even her own words did not land in my ears, I felt them instead, somewhere near the back of my skull like the sound came from inside me. Whisps of grey drifted from her head, strands of smoke turned into hair as she crouched before the fire. I could just make out the shape of her eyes, focused on the coals, then they shifted to the stone near her feet, then to me, locking onto mine.
+I watched as the smoke shaped itself into a woman’s form, stately, older than myself and fuller of figure. I said nothing. There was no need. Even her own words did not land in my ears, I felt them instead, somewhere near the back of my skull like the sound came from inside me. Wisps of grey drifted from her head, strands of smoke turned into hair as she crouched before the fire. I could just make out the shape of her eyes, focused on the coals, then they shifted to the stone near her feet, then to me, locking onto mine.
 
 In an instant the smoke surged into me and my vision blurred. I saw shapes that came into focus as people against a sunset over the water. An older woman, beautiful in spirit and body. I saw Simberlain with her, whispering something I could not understand. He held her hand, kissing it, staring at her with adoration, and the woman smiled.
 
@@ -42,13 +42,13 @@ Again, the two came into focus, this time against a background of darkness. The 
 
 The smoke retreated from my mind. I found myself still, watching the spirit in front of me. Her eyes had left mine, drifted back to the floor. She reached into the fire, snatching a flame as if it were solid. She held it to her throat, then dragged it across from one side to the other. The spirit collapsed onto the floor in front of the fire, a dark stain spreading from her wound onto the cold stone.
 
-Then she faded into black smoke that disappeared completely. I understood what had happened now. What drove her to stay when she should have wanted to leave this world. I looked to Darys, who remained asleep, then back to the hearth. I had not paid attention to the stone when I arrived, yet now I could imagine anything different.
+Then she faded into black smoke that disappeared completely. I understood what had happened now. What drove her to stay when she should have wanted to leave this world. I looked to Darys, who remained asleep, then back to the hearth. I had not paid attention to the stone when I arrived, yet now I could not imagine anything different.
 
 I prodded Darys to explain what had happened. That the spirit haunting the manor was the Warden herself who had come to have an affair with the merchant Simberlain. Darys did not believe me – the Warden had been known within the Temple as a woman of restraint, whom he had known personally. 
 
 Darys did not need to believe me, for what I told him was true regardless. Simberlain had seduced her, then rejected her. She did not want to go to the gods in fear of judgement, and could not bear the thought of leaving Simberlain. She sacrificed herself on the hearth like an altar of devotion, intent on remaining for as long as he did.
 
-Darys begged for another explanation. I could not provide it. Darys explained the harm that would come if it became known that the Warden had engaged in an affair with the merchant, a married man who was respected within the community, a supporter of the Empire. He appealed the Temple’s Tenets that it was better for all to keep what I had seen to myself. On this, I could not disagree, for much harm could come to the reputation of many if the transgression were to become none. And even if it came to light, it would not resolve the issue that kept the spirit in place.
+Darys begged for another explanation. I could not provide it. Darys explained the harm that would come if it became known that the Warden had engaged in an affair with the merchant, a married man who was respected within the community, a supporter of the Empire. He appealed the Temple’s Tenets that it was better for all to keep what I had seen to myself. On this, I could not disagree, for much harm could come to the reputation of many if the transgression were to become known. And even if it came to light, it would not resolve the issue that kept the spirit in place.
 
 I held my tongue. Part of me still wishes I had not. 
 
