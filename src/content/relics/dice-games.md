@@ -2,6 +2,7 @@
 title: Games for the People
 category: lore
 lead: "Simple dice can be used to entertain, to gamble, or to decide fates. Rich or poor, the only difference is the weight of what is at stake."
+image: /images/dice-games.jpg
 tags:
   - heartlands
   - nirashi
