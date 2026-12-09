@@ -2,6 +2,7 @@
 title: Moths to a Lantern
 category: lore
 lead: "Death is not the end – the Gods have created an eternal paradise beyond the Pale Lantern in the sky and charged the Void Hounds with escorting lost souls to the afterlife."
+image: /images/moths-lantern.jpg
 tags:
   - temple
   - restless-dead
