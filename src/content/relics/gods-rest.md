@@ -64,7 +64,7 @@ These tiny jesters, with their stupid open mouths, mocked him. The kind of insul
 
 The voice ripped him out of his memory and back into the cool night.
 
-“Only five silver for three arrows.”
+“Only five shards for three arrows.”
 
 He blinked himself back into the moment and looked behind the counter.
 
@@ -106,7 +106,7 @@ Yet now – sacred.
 
 The young man inhaled slowly, as if his body was starving for air but needed a moment to steady itself, needed permission to move again. He reached into his pocket, then placed the coins on the counter in front of the booth worker.
 
-“Five silvers.”
+“Five shards.”
 
 The worker smiled again, broader this time, showing cracked teeth, then reached into a vase behind the counter holding the padded arrows. He placed four of them in front of the man, then extended his arm toward the opposite end, to the jesters, palm open. He winked at the young man as if he had just given him an opportunity to cheat the system.
 
@@ -148,7 +148,7 @@ She lowered her head then, as if she had grown bored, then licked the drippings 
 
 The young man turned away, quickly, eyes shifting back to the worker behind the counter. His heart was racing. His thoughts scattered. Mouth ran dry.
 
-“Twenty silvers,” he snapped.
+“Twenty shards,” he snapped.
 
 The worker smiled, satisfied, as he counted eight more arrows and placed them on the counter.
 
