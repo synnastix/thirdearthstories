@@ -2,7 +2,7 @@
 title: Thornhold
 category: place
 lead: The meeting point between the Heartlands, the Plains of Somaria, and the Ryukhan Desert.
-
+image: /images/thornhold.jpg
 tags:
   - somari
   - sandborn
