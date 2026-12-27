@@ -38,6 +38,7 @@ const relics = defineCollection({
     category: z.enum(['place', 'faction', 'creature', 'lore']),
     lead: z.string(),
     image: z.string().optional(),
+    extraImages: z.array(z.object({ src: z.string(), caption: z.string().optional() })).optional(),
     tags: z.array(z.enum(ENCYCLOPEDIA_TAGS)).optional(),
   }),
 });

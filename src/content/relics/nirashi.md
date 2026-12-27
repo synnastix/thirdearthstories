@@ -2,7 +2,10 @@
 title: Nirashi
 category: faction
 lead: A people without a homeland. They have always wandered in strangers' lands, and they have made peace with that.
-image: /images/nirashi.jpg
+image: /images/nirashi-portrait.jpg
+extraImages:
+  - src: /images/nirashi.jpg
+    caption: Nirashi (earlier sketch)
 tags:
   - nirashi
   - heartlands
@@ -22,6 +25,8 @@ They are a resourceful people, I have learned. They harvest wool and hide from w
 But the Nirashi are adept at more than just the hunt. I have witnessed their connection to the world’s energies in wonder. To say that they are fortune tellers would be inaccurate, and is a myth held primarily by those who do not know them. Rather, they see shapes. The shape of things that were, and things that are. One of their elders told me that this is what allows them to clear the fog of the future, like a sculptor chipping away the stone to reveal a statue. It’s not that they know how to make dreams come true, despite what some might believe.  
 
 They were the first to use objects to channel mana. Another claim they’ve laid before me, though this I would remain skeptical of. It is, however, a practice so ingrained into their culture that the tools have become highly associated with their people, and the art of divination. Reflective bowls, thick paper cards with elaborate drawings, smooth bones cast on the floor… It’s understandable that some mistake them for wildkin or shaman.  
+
+![Nirashi, earlier sketch](/images/nirashi.jpg)
 
 Nirashi groups vary enormously in character. One may resemble a traveling merchant family, another a group of entertainers. Some focus on the hunt, and even offer services as mercenaries, if they don’t run off with your coin. What connects them is an uneasy comfort with impermanence, something most settled people recognize without being able to name directly.
 
